@@ -1,0 +1,7 @@
+CS301: Operating Systems Syllabus
+Unit 1: Process Management
+Subtopics: Process States, PCB (Process Control Block), Context Switching, CPU Scheduling Algorithms (FCFS, SJF, Round Robin).
+Unit 2: Deadlocks
+Subtopics: Four Necessary Conditions (Mutual Exclusion, Hold and Wait, No Preemption, Circular Wait), Banker's Algorithm, Deadlock Detection.
+Unit 3: Virtual Memory
+Subtopics: Paging, Page Tables, Translation Lookaside Buffer (TLB), Page Replacement Algorithms (FIFO, LRU, Optimal), Thrashing.

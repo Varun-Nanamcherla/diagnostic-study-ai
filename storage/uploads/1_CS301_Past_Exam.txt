@@ -1,0 +1,6 @@
+CS301 Final Exam Past Questions
+Q1. Explain the four necessary conditions required for a deadlock to occur and how breaking Hold and Wait prevents it.
+Q2. Why is context switching considered pure system overhead, and what data structure stores the saved process state?
+Q3. Compare FIFO and LRU page replacement policies and define thrashing in virtual memory systems.
+Q4. Trace Banker's Algorithm to determine whether the given resource allocation state is safe.
+Q5. Explain how a Translation Lookaside Buffer (TLB) reduces effective memory access time during paging.

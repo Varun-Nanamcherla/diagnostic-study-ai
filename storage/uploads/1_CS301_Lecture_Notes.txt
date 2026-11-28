@@ -1,0 +1,8 @@
+Unit 1: Process Management
+A process transitions through New, Ready, Running, Waiting, and Terminated states. Context switching saves the state of an old process in its PCB and loads the saved state of a new process; context switch time is pure overhead because the system does no useful work while switching. Round Robin scheduling assigns a fixed time quantum to each process in the ready queue, preventing starvation.
+
+Unit 2: Deadlocks
+A deadlock can arise if four conditions hold simultaneously: Mutual Exclusion, Hold and Wait, No Preemption, and Circular Wait. Breaking any one of these four conditions prevents deadlock. Banker's Algorithm is a deadlock avoidance algorithm that tests for safety by simulating the allocation of predetermined maximum possible amounts of all resources.
+
+Unit 3: Virtual Memory
+Paging eliminates external fragmentation by dividing physical memory into fixed-size frames and logical memory into same-sized pages. The Translation Lookaside Buffer (TLB) is a fast hardware cache that stores recent virtual-to-physical page translations. Thrashing occurs when a process spends more time paging (swapping pages in and out of disk) than executing instructions, causing CPU utilization to plummet.
